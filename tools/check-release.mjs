@@ -21,6 +21,7 @@ need(pkg.exports?.['.'], '缺 exports["."]');
 need(pkg.dsh?.bundle?.patch, '缺 dsh.bundle.patch');
 need(pkg.dsh?.client?.platform === 'web', '缺 dsh.client.platform = "web"');
 need(Array.isArray(pkg.files) && pkg.files.includes('lib'), 'files 没包含 lib');
+need(Array.isArray(pkg.files) && pkg.files.includes('cordis.patch.yml'), 'files 没包含 cordis.patch.yml（装的时候会找不到补丁，必然失败）');
 need(pkg.repository?.url, '缺 repository（列表里要靠它回源核对）');
 need(pkg.homepage || pkg.repository?.url, '缺 homepage');
 need(pkg.scripts?.prepublishOnly, '缺 prepublishOnly 自检脚本');
