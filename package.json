@@ -1,0 +1,67 @@
+{
+  "name": "dsh-fish-mind",
+  "version": "0.2.0",
+  "private": false,
+  "type": "module",
+  "main": "lib/host.js",
+  "exports": {
+    ".": "./lib/host.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "slots"
+      ],
+      "external": [
+        "react"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.3",
+    "node": ">=22.5.0"
+  },
+  "peerDependencies": {
+    "dsh-fish-soul": ">=0.19.0"
+  },
+  "peerDependenciesMeta": {
+    "dsh-fish-soul": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "check": "node tools/check-release.mjs && node tools/check-host.mjs && node tools/check-client.mjs",
+    "check:release": "node tools/check-release.mjs",
+    "prepublishOnly": "node tools/check-release.mjs"
+  },
+  "description": "鱼的记忆星图：左侧栏面板只读展示 dsh-fish-soul 的长期记忆，并在上下文超限时把这段对话写回她的记忆库，换会话也接得上。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "fish-soul",
+    "memory",
+    "starmap",
+    "long-term-memory"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MoQlyjL/dsh-fish-mind.git"
+  },
+  "homepage": "https://github.com/MoQlyjL/dsh-fish-mind#readme",
+  "bugs": {
+    "url": "https://github.com/MoQlyjL/dsh-fish-mind/issues"
+  }
+}

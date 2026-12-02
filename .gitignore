@@ -1,0 +1,10 @@
+# 本地/临时产物，不进仓库
+.tools/
+node_modules/
+preview-demo.html
+preview-empty.html
+starmap-demo.png
+starmap-empty.png
+panel-demo.png
+*.log
+npm-debug.log*
