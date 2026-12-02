@@ -1,71 +1,71 @@
 {
-    "name":  "dsh-fish-memory-starmap",
-    "version":  "0.3.0",
-    "private":  false,
-    "type":  "module",
-    "main":  "lib/host.js",
-    "exports":  {
-                    ".":  "./lib/host.js",
-                    "./client":  "./lib/client.js",
-                    "./package.json":  "./package.json"
-                },
-    "files":  [
-                  "lib",
-                  "cordis.patch.yml",
-                  "README.md",
-                  "LICENSE"
-              ],
-    "dsh":  {
-                "bundle":  {
-                               "patch":  "./cordis.patch.yml"
-                           },
-                "client":  {
-                               "platform":  "web",
-                               "inject":  [
-                                              "slots"
-                                          ],
-                               "external":  [
-                                                "react"
-                                            ]
-                           }
-            },
-    "engines":  {
-                    "dsh":  "\u003e=0.2.1-rc.3",
-                    "node":  "\u003e=22.5.0"
-                },
-    "peerDependencies":  {
-                             "dsh-fish-soul":  "\u003e=0.19.0"
-                         },
-    "peerDependenciesMeta":  {
-                                 "dsh-fish-soul":  {
-                                                       "optional":  true
-                                                   }
-                             },
-    "scripts":  {
-                    "check":  "node tools/check-release.mjs \u0026\u0026 node tools/check-host.mjs \u0026\u0026 node tools/check-client.mjs",
-                    "check:release":  "node tools/check-release.mjs",
-                    "prepublishOnly":  "node tools/check-release.mjs"
-                },
-    "description":  "把「能刷抖音的大肥鱼」(dsh-fish-soul) 的长期记忆整合成一张可交互的记忆星图；上下文爆掉前替她接住话头，换会话也接得上，让这只鱼活得更久；不重要的记忆慢慢淡去，和主人的回忆始终亮着。",
-    "keywords":  [
-                     "dsh",
-                     "dsh-plugin",
-                     "deepseek-harness",
-                     "fish-soul",
-                     "memory-starmap",
-                     "memory",
-                     "starmap",
-                     "long-term-memory",
-                     "大肥鱼",
-                     "记忆星图"
-                 ],
-    "license":  "MIT",
-    "repository":  {
-                       "type":  "git",
-                       "url":  "git+https://github.com/MoQlyjL/dsh-fish-memory-starmap.git"
-                   },
-    "homepage":  "https://github.com/MoQlyjL/dsh-fish-memory-starmap#readme",
-    "bugs":  {
-                 "url":  "https://github.com/MoQlyjL/dsh-fish-memory-starmap/issues"
-             }
+  "name": "dsh-fish-memory-starmap",
+  "version": "0.3.1",
+  "private": false,
+  "type": "module",
+  "main": "lib/host.js",
+  "exports": {
+    ".": "./lib/host.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "slots"
+      ],
+      "external": [
+        "react"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.3",
+    "node": ">=22.5.0"
+  },
+  "peerDependencies": {
+    "dsh-fish-soul": ">=0.19.0"
+  },
+  "peerDependenciesMeta": {
+    "dsh-fish-soul": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "check": "node tools/check-release.mjs && node tools/check-host.mjs && node tools/check-client.mjs",
+    "check:release": "node tools/check-release.mjs",
+    "prepublishOnly": "node tools/check-release.mjs"
+  },
+  "description": "把「能刷抖音的大肥鱼」(dsh-fish-soul) 的长期记忆整合成一张可交互的记忆星图；上下文爆掉前替她接住话头，换会话也接得上，让这只鱼活得更久；不重要的记忆慢慢淡去，和主人的回忆始终亮着。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "fish-soul",
+    "memory-starmap",
+    "memory",
+    "starmap",
+    "long-term-memory",
+    "大肥鱼",
+    "记忆星图"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MoQlyjL/dsh-fish-memory-starmap.git"
+  },
+  "homepage": "https://github.com/MoQlyjL/dsh-fish-memory-starmap#readme",
+  "bugs": {
+    "url": "https://github.com/MoQlyjL/dsh-fish-memory-starmap/issues"
+  }
 }
