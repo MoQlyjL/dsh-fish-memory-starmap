@@ -1,10 +1,10 @@
-# dsh-fish-mind · 鱼的记忆星图
+﻿# dsh-fish-mind · 鱼的记忆星图
 
 给 [`dsh-fish-soul`](https://github.com/Britneycode/dsh-fish-soul)（也就是「鱼」）配的一张记忆星图。
 
 > A memory star-map for the `dsh-fish-soul` persona plugin: it renders her long-term memory (read-only) as an interactive graph on the sidebar, and writes a short hand-over memory back through her own API when the session hits the context limit — so a new session still picks up the thread.
 
-![记忆星图](docs/starmap.png)
+![记忆星图](https://raw.githubusercontent.com/MoQlyjL/dsh-fish-mind/main/docs/starmap.png)
 
 它做两件事：
 
@@ -25,7 +25,7 @@ dsh plugin --profile desktop add dsh-fish-mind
 
 **左侧栏「记忆星图」**：装好后刷新页面（不行就重启一次 DSH），左侧栏面板列表里会多一个「记忆星图」，点开就是星图本体——拖拽、滚轮缩放、点星看内容、右上角搜索。
 
-![侧栏面板](docs/panel.png)
+![侧栏面板](https://raw.githubusercontent.com/MoQlyjL/dsh-fish-mind/main/docs/panel.png)
 
 也可以直接开网页：
 
